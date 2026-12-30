@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Notepad App</string>
+
+    <string name="search_notes">Search notes</string>
+    <string name="new_note">New note</string>
+    <string name="edit_note">Edit note</string>
+    <string name="new_note_desc">Create a new note</string>
+    <string name="navigate_back">Back</string>
+
+    <string name="title_hint">Title</string>
+    <string name="body_hint">Start writing…</string>
+
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="discard">Discard</string>
+
+    <string name="empty_title">No notes yet</string>
+    <string name="empty_desc">Tap the button below to write your first note</string>
+    <string name="no_match_title">No matching notes</string>
+    <string name="no_match_desc">Try a different search term</string>
+
+    <string name="untitled">Untitled note</string>
+    <string name="stats_empty">0 words, 0 characters</string>
+    <string name="stats_fmt">%1$d words, %2$d characters</string>
+
+    <string name="notes_one">1 note</string>
+    <string name="notes_many">%1$d notes</string>
+    <string name="notes_of">%1$d of %2$d notes</string>
+
+    <string name="saved">Note saved</string>
+    <string name="deleted">Note deleted</string>
+    <string name="empty_note">Write something first</string>
+
+    <string name="unsaved_title">Unsaved changes</string>
+    <string name="unsaved_msg">Save your changes to this note?</string>
+    <string name="delete_title">Delete note?</string>
+    <string name="delete_msg">This note will be permanently removed.</string>
+</resources>

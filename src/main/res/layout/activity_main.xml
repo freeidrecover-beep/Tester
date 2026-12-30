@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/container_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground">
+
+    <!-- Screen 1: notes list -->
+    <include
+        layout="@layout/view_list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Screen 2: note editor (swapped in at runtime) -->
+    <include
+        layout="@layout/view_editor"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</FrameLayout>

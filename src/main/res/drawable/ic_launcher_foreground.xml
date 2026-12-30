@@ -1,0 +1,152 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Swirl petal 1: top, teal to blue -->
+    <group android:pivotX="54" android:pivotY="54" android:rotation="0">
+        <path android:pathData="M54,54C49,43 44,31 54,25C65,19 76,27 76,39C76,49 67,56 54,54Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="76"
+                    android:endY="52"
+                    android:startX="46"
+                    android:startY="22"
+                    android:type="linear"
+                    android:startColor="#2FE0C0"
+                    android:endColor="#22D3EE" />
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- Swirl petal 2: right, dark navy -->
+    <group android:pivotX="54" android:pivotY="54" android:rotation="72">
+        <path android:pathData="M54,54C49,43 44,31 54,25C65,19 76,27 76,39C76,49 67,56 54,54Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="76"
+                    android:endY="52"
+                    android:startX="46"
+                    android:startY="22"
+                    android:type="linear"
+                    android:startColor="#202A63"
+                    android:endColor="#4338CA" />
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- Swirl petal 3: bottom-right, blue to violet -->
+    <group android:pivotX="54" android:pivotY="54" android:rotation="144">
+        <path android:pathData="M54,54C49,43 44,31 54,25C65,19 76,27 76,39C76,49 67,56 54,54Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="76"
+                    android:endY="52"
+                    android:startX="46"
+                    android:startY="22"
+                    android:type="linear"
+                    android:startColor="#2563EB"
+                    android:endColor="#7C3AED" />
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- Swirl petal 4: bottom-left, violet -->
+    <group android:pivotX="54" android:pivotY="54" android:rotation="216">
+        <path android:pathData="M54,54C49,43 44,31 54,25C65,19 76,27 76,39C76,49 67,56 54,54Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="76"
+                    android:endY="52"
+                    android:startX="46"
+                    android:startY="22"
+                    android:type="linear"
+                    android:startColor="#7C3AED"
+                    android:endColor="#A855F7" />
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- Swirl petal 5: left, purple to teal -->
+    <group android:pivotX="54" android:pivotY="54" android:rotation="288">
+        <path android:pathData="M54,54C49,43 44,31 54,25C65,19 76,27 76,39C76,49 67,56 54,54Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="76"
+                    android:endY="52"
+                    android:startX="46"
+                    android:startY="22"
+                    android:type="linear"
+                    android:startColor="#8B5CF6"
+                    android:endColor="#2FE0C0" />
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- Speech-bubble tail at bottom -->
+    <path android:pathData="M48,70L62,76C56,80 51,83 47,86C51,80 51,75 48,70Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="54"
+                android:endY="86"
+                android:startX="47"
+                android:startY="68"
+                android:type="linear"
+                android:startColor="#2FE0C0"
+                android:endColor="#22D3EE" />
+        </aapt:attr>
+    </path>
+
+    <!-- Robot ears -->
+    <path
+        android:fillColor="#CDD2FF"
+        android:pathData="M30,57a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" />
+    <path
+        android:fillColor="#CDD2FF"
+        android:pathData="M68,57a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" />
+
+    <!-- Robot helmet -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,42H58A14,14 0 0 1 72,56V58A14,14 0 0 1 58,72H50A14,14 0 0 1 36,58V56A14,14 0 0 1 50,42Z" />
+
+    <!-- Robot face screen -->
+    <path
+        android:fillColor="#05060E"
+        android:pathData="M50,47H58A9,9 0 0 1 67,56V58A9,9 0 0 1 58,67H50A9,9 0 0 1 41,58V56A9,9 0 0 1 50,47Z" />
+
+    <!-- Happy closed eyes -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M45,57Q48.5,51.5 52,57"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.2" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M56,57Q59.5,51.5 63,57"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.2" />
+
+    <!-- Smile -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M49,61.5Q54,65.5 59,61.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+
+    <!-- Antenna -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,43L54,33"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50.5,30a3.5,3.5 0 1,0 7,0a3.5,3.5 0 1,0 -7,0Z" />
+</vector>
